@@ -1,0 +1,7 @@
+(version 1)
+(rule "USB pair kept away from GND pours (90 ohm coupled microstrip)"
+  (condition "A.NetClass == 'USB' && B.Type == 'Zone'")
+  (constraint clearance (min 0.35mm)))
+(rule "RF CPWG gap to GND pours"
+  (condition "A.NetClass == 'RF' && B.Type == 'Zone'")
+  (constraint clearance (min 0.2mm)))

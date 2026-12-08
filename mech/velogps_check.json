@@ -1,0 +1,275 @@
+{
+ "pcb_step": "/home/skndr/WS/TunisianEmbedded/projects/gps/boards/velogps/velogps.step",
+ "interferences": [],
+ "mass_g": 101.4,
+ "near_pcb_lt_0p25mm": [
+  [
+   "carte_microsd",
+   9,
+   0.0
+  ],
+  [
+   "carte_microsd",
+   10,
+   0.0
+  ],
+  [
+   "clavier_facade",
+   79,
+   0.205
+  ],
+  [
+   "fiche_batterie",
+   83,
+   0.0
+  ],
+  [
+   "fiche_batterie",
+   84,
+   0.0
+  ],
+  [
+   "fiche_batterie",
+   85,
+   0.0
+  ],
+  [
+   "coque_avant",
+   133,
+   0.184
+  ],
+  [
+   "retenue_clavier",
+   133,
+   0.21
+  ],
+  [
+   "joint_usb",
+   133,
+   0.0
+  ],
+  [
+   "membrane_laterale",
+   138,
+   0.217
+  ],
+  [
+   "clavier_facade",
+   152,
+   0.205
+  ],
+  [
+   "coque_avant",
+   157,
+   0.18
+  ],
+  [
+   "coque_arriere",
+   188,
+   0.179
+  ],
+  [
+   "batterie",
+   188,
+   0.165
+  ],
+  [
+   "coque_avant",
+   189,
+   0.09
+  ],
+  [
+   "coque_arriere",
+   189,
+   0.0
+  ],
+  [
+   "batterie",
+   189,
+   0.2
+  ],
+  [
+   "membrane_laterale",
+   189,
+   0.126
+  ],
+  [
+   "joint_usb",
+   189,
+   0.19
+  ]
+ ],
+ "bbox_mm": [
+  61.0,
+  100.0,
+  20.8
+ ],
+ "zmin_zmax": [
+  -3.6,
+  17.2
+ ],
+ "parts": {
+  "coque_avant": {
+   "volume_cm3": 11.814,
+   "mass_g": 14.18
+  },
+  "coque_arriere": {
+   "volume_cm3": 11.668,
+   "mass_g": 14.0
+  },
+  "carte_reelle": {
+   "volume_cm3": 8.003,
+   "mass_g": 15.32
+  },
+  "ecran": {
+   "volume_cm3": 4.41,
+   "mass_g": 9.7
+  },
+  "batterie": {
+   "volume_cm3": 13.245,
+   "mass_g": 29.0
+  },
+  "batterie_circuit": {
+   "volume_cm3": 0.075,
+   "mass_g": 0.14
+  },
+  "batterie_languettes": {
+   "volume_cm3": 0.003,
+   "mass_g": 0.03
+  },
+  "fiche_batterie": {
+   "volume_cm3": 0.049,
+   "mass_g": 0.06
+  },
+  "fil_noir": {
+   "volume_cm3": 0.02,
+   "mass_g": 0.04
+  },
+  "fil_rouge": {
+   "volume_cm3": 0.017,
+   "mass_g": 0.03
+  },
+  "mousse": {
+   "volume_cm3": 0.6,
+   "mass_g": 0.09
+  },
+  "lentille": {
+   "volume_cm3": 3.204,
+   "mass_g": 8.01
+  },
+  "lentille_serigraphie": {
+   "volume_cm3": 2.804,
+   "mass_g": 7.01
+  },
+  "adhesif_psa": {
+   "volume_cm3": 0.074,
+   "mass_g": 0.07
+  },
+  "nappe_ecran": {
+   "volume_cm3": 0.01,
+   "mass_g": 0.01
+  },
+  "nappe_tactile": {
+   "volume_cm3": 0.004,
+   "mass_g": 0.01
+  },
+  "joint_torique": {
+   "volume_cm3": 0.24,
+   "mass_g": 0.28
+  },
+  "clavier_facade": {
+   "volume_cm3": 0.42,
+   "mass_g": 0.48
+  },
+  "retenue_clavier": {
+   "volume_cm3": 0.044,
+   "mass_g": 0.34
+  },
+  "membrane_laterale": {
+   "volume_cm3": 0.134,
+   "mass_g": 0.15
+  },
+  "event_eptfe": {
+   "volume_cm3": 0.006,
+   "mass_g": 0.01
+  },
+  "joint_usb": {
+   "volume_cm3": 0.019,
+   "mass_g": 0.02
+  },
+  "carte_microsd": {
+   "volume_cm3": 0.119,
+   "mass_g": 0.19
+  },
+  "vis_H1": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "vis_H2": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "vis_H3": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "vis_H4": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "vis_H5": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "vis_H6": {
+   "volume_cm3": 0.047,
+   "mass_g": 0.37
+  },
+  "joint_sous_tete_H1": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  },
+  "joint_sous_tete_H2": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  },
+  "joint_sous_tete_H3": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  },
+  "joint_sous_tete_H4": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  },
+  "joint_sous_tete_H5": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  },
+  "joint_sous_tete_H6": {
+   "volume_cm3": 0.005,
+   "mass_g": 0.01
+  }
+ },
+ "shells": {
+  "coque_avant": {
+   "volume_cm3": 11.814,
+   "area_cm2": 161.47,
+   "size_mm": [
+    100.23,
+    61.23,
+    14.5
+   ],
+   "valid": true
+  },
+  "coque_arriere": {
+   "volume_cm3": 11.668,
+   "area_cm2": 164.76,
+   "size_mm": [
+    100.08,
+    61.08,
+    12.85
+   ],
+   "valid": true
+  }
+ }
+}

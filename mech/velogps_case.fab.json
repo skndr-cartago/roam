@@ -1,0 +1,19 @@
+{
+  "kind": "3dp",
+  "name": "VéloGPS boîtier – coques avant + arrière (prototype)",
+  "source": "velogps_case.step",
+  "qty": 2,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 23.482,
+    "area_cm2": 326.23,
+    "size_x_mm": 100.0,
+    "size_y_mm": 61.0,
+    "size_z_mm": 20.8
+  },
+  "notes": "Prototype de forme/ajustement (2 corps : coque_avant 11.814 cm3 / 161.47 cm2, coque_arriere 11.668 cm3 / 164.76 cm2). Série prévue en injection PC (moule 2 empreintes + tiroirs), non commandable via ce fichier. Le MJF PA12 est poreux : pas d'essai IP67 sur ces pièces sans imprégnation."
+}

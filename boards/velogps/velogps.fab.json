@@ -1,0 +1,19 @@
+{
+  "kind": "pcb",
+  "name": "Carte principale VéloGPS",
+  "source": "velogps.kicad_pcb",
+  "qty": 5,
+  "order": false,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.0,
+    "color": "green",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 55.0,
+    "height_mm": 92.0,
+    "min_drill_mm": 0.2
+  }
+}

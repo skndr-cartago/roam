@@ -1,0 +1,189 @@
+(footprint "ANT-TH_L18.0-W18.0_C9900026472"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "009ebcde-f289-49b4-be24-e6e736ddad6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ANT-TH_L18.0-W18.0_C9900026472"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "0a6d0c85-9ebc-40d5-97ac-82c10374b560")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1fb32280-150a-4a46-b8a0-af381f20511b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f520305-c936-4821-8998-3be904a2797c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C784395"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b62e44d6-5f38-432f-a6ea-6c1958fec096")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8.85 -10.15)
+		(end -8.85 7.85)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "443172d0-2ae1-4742-b94c-74160d50db1f")
+	)
+	(fp_line
+		(start -8.85 7.85)
+		(end 9.15 7.85)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b67d05cd-e7e6-45b7-b3de-212f2d731fd1")
+	)
+	(fp_line
+		(start 9.15 -10.15)
+		(end -8.85 -10.15)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aebc4fb4-97f0-4e4b-a040-c31e43346675")
+	)
+	(fp_line
+		(start 9.15 7.85)
+		(end 9.15 -10.15)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5fd461b-891c-4d6a-a56e-78db4d5db03d")
+	)
+	(fp_arc
+		(start 0.78 1.43)
+		(mid -0.902256 -1.356183)
+		(end 1.017577 1.271942)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "070c2914-e1b6-47ca-ae79-9b63135702ca")
+	)
+	(fp_arc
+		(start 1 2.48)
+		(mid -0.373964 -3.46906)
+		(end 1.2664 2.412122)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5fddecb9-47db-4ac2-bb9f-94bad53020c4")
+	)
+	(fp_circle
+		(center 9.15 -10.15)
+		(end 9.18 -10.15)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "988f39d8-69ee-4500-b3ea-ae7ae0717981")
+	)
+	(fp_rect
+		(start -9.1 -10.4)
+		(end 9.45 8.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "65a64e8d-968e-463b-ae65-c474f0b5481a")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4dc264dc-b5f2-4bee-b75e-2d00572d1080")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eae1274b-d456-4969-bd9d-4a6fc56d4e47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.100024)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e1de30ba-f133-4fc3-afec-b479a5942f4e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/velogps_parts.3dshapes/ANT-TH_L18.0-W18.0_C9900026472.step"
+		(offset
+			(xyz 0.15 1.155 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

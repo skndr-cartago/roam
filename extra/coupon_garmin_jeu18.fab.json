@@ -1,0 +1,19 @@
+{
+  "kind": "3dp",
+  "name": "VéloGPS coupon fixation quart de tour, hauteur sous pattes 1.8",
+  "source": "coupon_garmin_jeu18.step",
+  "qty": 2,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 3.538,
+    "area_cm2": 41.39,
+    "size_x_mm": 40.0,
+    "size_y_mm": 40.0,
+    "size_z_mm": 5.55
+  },
+  "notes": "Coupon d'essai généré par mech/velogps_case.py (voir mech/README.md). Pièce de validation, pas une pièce série."
+}

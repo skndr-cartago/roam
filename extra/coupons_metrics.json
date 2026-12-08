@@ -1,0 +1,38 @@
+{
+ "coupon_bas_coque_avant": {
+  "volume_cm3": 4.388,
+  "area_cm2": 62.44,
+  "size_mm": [
+   61.23,
+   36.12,
+   14.5
+  ]
+ },
+ "coupon_garmin_jeu18": {
+  "volume_cm3": 3.538,
+  "area_cm2": 41.39,
+  "size_mm": [
+   40.0,
+   40.0,
+   5.55
+  ]
+ },
+ "coupon_garmin_jeu20": {
+  "volume_cm3": 3.558,
+  "area_cm2": 41.69,
+  "size_mm": [
+   40.0,
+   40.0,
+   5.75
+  ]
+ },
+ "coupon_garmin_jeu22": {
+  "volume_cm3": 3.579,
+  "area_cm2": 42.0,
+  "size_mm": [
+   40.0,
+   40.0,
+   5.95
+  ]
+ }
+}

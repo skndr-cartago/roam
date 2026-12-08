@@ -1,0 +1,241 @@
+[
+ {
+  "rep": 1,
+  "designation": "Lentille de protection + tactile CTP (sérigraphie, fenêtres ALS/LED) et nappe tactile",
+  "matiere_ref": "Verre trempé 1,5 + GFF, FT6336U, FPC 6P",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   122.0
+  ],
+  "pieces": [
+   "lentille",
+   "lentille_serigraphie",
+   "nappe_tactile"
+  ]
+ },
+ {
+  "rep": 2,
+  "designation": "Adhésif PSA périphérique",
+  "matiere_ref": "VHB/PSA 0,2",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   110.0
+  ],
+  "pieces": [
+   "adhesif_psa"
+  ]
+ },
+ {
+  "rep": 3,
+  "designation": "Écran mémoire Sharp + nappe pliée",
+  "matiere_ref": "LS027B7DH01, FPC 10P",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   96.0
+  ],
+  "pieces": [
+   "ecran",
+   "nappe_ecran"
+  ]
+ },
+ {
+  "rep": 4,
+  "designation": "Coque avant (plateau, nervures écran, bossages, caches-lumière)",
+  "matiere_ref": "PC injecté, paroi 1,7",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   76.0
+  ],
+  "pieces": [
+   "coque_avant"
+  ]
+ },
+ {
+  "rep": 5,
+  "designation": "Clavier façade 2 touches (pictogrammes en relief), posé par l'intérieur",
+  "matiere_ref": "Silicone LSR 50 Sh",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   66.0
+  ],
+  "pieces": [
+   "clavier_facade"
+  ]
+ },
+ {
+  "rep": 6,
+  "designation": "Retenue clavier (rivetée à chaud)",
+  "matiere_ref": "Inox 301, 0,3",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   60.0
+  ],
+  "pieces": [
+   "retenue_clavier"
+  ]
+ },
+ {
+  "rep": 7,
+  "designation": "Membrane bouton latéral, posée par l'intérieur",
+  "matiere_ref": "Silicone LSR 50 Sh",
+  "qte": 1,
+  "dx_dz_mm": [
+   14.0,
+   76.0
+  ],
+  "pieces": [
+   "membrane_laterale"
+  ]
+ },
+ {
+  "rep": 8,
+  "designation": "Carte VéloGPS avec composants (STEP réel)",
+  "matiere_ref": "PCB 55 × 92 × 1,0, 4 couches",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   44.0
+  ],
+  "pieces": [
+   "carte_reelle"
+  ]
+ },
+ {
+  "rep": 17,
+  "designation": "Carte microSD 8 Go industrielle (sortie du support J501 vers +x)",
+  "matiere_ref": "microSD 15 × 11 × 0,7-1,0",
+  "qte": 1,
+  "dx_dz_mm": [
+   16.0,
+   44.0
+  ],
+  "pieces": [
+   "carte_microsd"
+  ]
+ },
+ {
+  "rep": 9,
+  "designation": "Joint du réceptacle USB-C",
+  "matiere_ref": "Silicone 70 Sh, DI 5,3 × Ø1,1",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   44.0
+  ],
+  "pieces": [
+   "joint_usb"
+  ]
+ },
+ {
+  "rep": 10,
+  "designation": "Batterie LiPo 704050 sans PCM (accepte 603450), circuit de soudure, fils AWG28 rouge BAT+ / noir BAT- et fiche MX1.25 2P",
+  "matiere_ref": "1S 1500 mAh, fils ≈ 60 mm avec boucle de service",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   28.0
+  ],
+  "pieces": [
+   "batterie",
+   "batterie_circuit",
+   "batterie_languettes",
+   "fiche_batterie",
+   "fil_noir",
+   "fil_rouge"
+  ]
+ },
+ {
+  "rep": 11,
+  "designation": "Mousse sous batterie",
+  "matiere_ref": "Mousse PU adhésive 0,3",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   22.0
+  ],
+  "pieces": [
+   "mousse"
+  ]
+ },
+ {
+  "rep": 12,
+  "designation": "Joint torique périmétrique",
+  "matiere_ref": "EPDM/silicone Ø1,0, DI ≈ 93,5",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   12.0
+  ],
+  "pieces": [
+   "joint_torique"
+  ]
+ },
+ {
+  "rep": 13,
+  "designation": "Coque arrière avec fixation quart de tour",
+  "matiere_ref": "PC injecté",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   0.0
+  ],
+  "pieces": [
+   "coque_arriere"
+  ]
+ },
+ {
+  "rep": 14,
+  "designation": "Évent ePTFE adhésif Ø6",
+  "matiere_ref": "Membrane ePTFE IP67",
+  "qte": 1,
+  "dx_dz_mm": [
+   0,
+   6.0
+  ],
+  "pieces": [
+   "event_eptfe"
+  ]
+ },
+ {
+  "rep": 15,
+  "designation": "Vis M2 × 12 auto-taraudeuse plastique (type PT)",
+  "matiere_ref": "Acier zingué",
+  "qte": 6,
+  "dx_dz_mm": [
+   0,
+   -26.0
+  ],
+  "pieces": [
+   "vis_H1",
+   "vis_H2",
+   "vis_H3",
+   "vis_H4",
+   "vis_H5",
+   "vis_H6"
+  ]
+ },
+ {
+  "rep": 16,
+  "designation": "Joint torique sous tête",
+  "matiere_ref": "Ø2 × 0,8, NBR/silicone",
+  "qte": 6,
+  "dx_dz_mm": [
+   0,
+   -16.0
+  ],
+  "pieces": [
+   "joint_sous_tete_H1",
+   "joint_sous_tete_H2",
+   "joint_sous_tete_H3",
+   "joint_sous_tete_H4",
+   "joint_sous_tete_H5",
+   "joint_sous_tete_H6"
+  ]
+ }
+]
