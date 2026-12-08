@@ -1,0 +1,70 @@
+Construction (DETAIL=1)
+ coque avant ok
+ coque arrière ok
+ carte réelle : /home/skndr/WS/TunisianEmbedded/projects/gps/boards/velogps/velogps.step (190 solides)
+ joint ok
+ clavier ok
+ membrane ok
+Interférences (volume > 0.001 mm3) : 0
+Jeux carte réelle / boîtier < 0.25 mm (contacts prévus inclus) : 19
+  carte_microsd          carte#9   0.000 mm  [x_pcb 6.95..14.00 y_pcb 32.88..44.13 z -0.01..1.49]
+  carte_microsd          carte#10  0.000 mm  [x_pcb 8.55..14.00 y_pcb 32.87..44.13 z -0.01..1.50]
+  fiche_batterie         carte#83  0.000 mm  [x_pcb 51.79..53.69 y_pcb 52.85..54.35 z -0.01..2.70]
+  fiche_batterie         carte#84  0.000 mm  [x_pcb 51.79..53.69 y_pcb 58.85..60.35 z -0.01..2.70]
+  fiche_batterie         carte#85  0.000 mm  [x_pcb 49.64..54.89 y_pcb 52.85..60.35 z -0.00..3.61]
+  joint_usb              carte#133 0.000 mm  [x_pcb 41.50..51.50 y_pcb 84.89..93.40 z -1.20..4.49]
+  coque_arriere          carte#189 0.000 mm  [x_pcb 0.00..55.00 y_pcb 0.00..92.00 z -1.00..-0.09]
+  coque_avant            carte#189 0.090 mm  [x_pcb 0.00..55.00 y_pcb 0.00..92.00 z -1.00..-0.09]
+  membrane_laterale      carte#189 0.126 mm  [x_pcb 0.00..55.00 y_pcb 0.00..92.00 z -1.00..-0.09]
+  batterie               carte#188 0.165 mm  [x_pcb 0.30..54.70 y_pcb 0.30..91.70 z -1.04..-1.00]
+  coque_arriere          carte#188 0.179 mm  [x_pcb 0.30..54.70 y_pcb 0.30..91.70 z -1.04..-1.00]
+  coque_avant            carte#157 0.180 mm  [x_pcb 45.70..47.30 y_pcb 17.20..18.00 z -0.01..1.09]
+  coque_avant            carte#133 0.184 mm  [x_pcb 41.50..51.50 y_pcb 84.89..93.40 z -1.20..4.49]
+  joint_usb              carte#189 0.190 mm  [x_pcb 0.00..55.00 y_pcb 0.00..92.00 z -1.00..-0.09]
+  batterie               carte#189 0.200 mm  [x_pcb 0.00..55.00 y_pcb 0.00..92.00 z -1.00..-0.09]
+  clavier_facade         carte#79  0.205 mm  [x_pcb 21.92..24.08 y_pcb 86.92..89.08 z 1.04..1.54]
+  clavier_facade         carte#152 0.205 mm  [x_pcb 36.92..39.08 y_pcb 86.92..89.08 z 1.04..1.54]
+  retenue_clavier        carte#133 0.210 mm  [x_pcb 41.50..51.50 y_pcb 84.89..93.40 z -1.20..4.49]
+  membrane_laterale      carte#138 0.217 mm  [x_pcb 52.00..55.50 y_pcb 42.90..47.10 z -0.40..1.77]
+  masse coque_avant                    11.81 cm3   14.18 g
+  masse coque_arriere                  11.67 cm3   14.00 g
+  masse carte_reelle                    8.00 cm3   15.32 g
+  masse ecran                           4.41 cm3    9.70 g
+  masse batterie                       13.24 cm3   29.00 g
+  masse batterie_circuit                0.07 cm3    0.14 g
+  masse batterie_languettes             0.00 cm3    0.03 g
+  masse fiche_batterie                  0.05 cm3    0.06 g
+  masse fil_noir                        0.02 cm3    0.04 g
+  masse fil_rouge                       0.02 cm3    0.03 g
+  masse mousse                          0.60 cm3    0.09 g
+  masse lentille                        3.20 cm3    8.01 g
+  masse lentille_serigraphie            2.80 cm3    7.01 g
+  masse adhesif_psa                     0.07 cm3    0.07 g
+  masse nappe_ecran                     0.01 cm3    0.01 g
+  masse nappe_tactile                   0.00 cm3    0.01 g
+  masse joint_torique                   0.24 cm3    0.28 g
+  masse clavier_facade                  0.42 cm3    0.48 g
+  masse retenue_clavier                 0.04 cm3    0.34 g
+  masse membrane_laterale               0.13 cm3    0.15 g
+  masse event_eptfe                     0.01 cm3    0.01 g
+  masse joint_usb                       0.02 cm3    0.02 g
+  masse carte_microsd                   0.12 cm3    0.19 g
+  masse vis_H1                          0.05 cm3    0.37 g
+  masse vis_H2                          0.05 cm3    0.37 g
+  masse vis_H3                          0.05 cm3    0.37 g
+  masse vis_H4                          0.05 cm3    0.37 g
+  masse vis_H5                          0.05 cm3    0.37 g
+  masse vis_H6                          0.05 cm3    0.37 g
+  masse joint_sous_tete_H1              0.00 cm3    0.01 g
+  masse joint_sous_tete_H2              0.00 cm3    0.01 g
+  masse joint_sous_tete_H3              0.00 cm3    0.01 g
+  masse joint_sous_tete_H4              0.00 cm3    0.01 g
+  masse joint_sous_tete_H5              0.00 cm3    0.01 g
+  masse joint_sous_tete_H6              0.00 cm3    0.01 g
+Masse totale estimée : 101.4 g
+Encombrement : 61.00 x 100.00 x 20.80 mm (Z -3.60..17.20)
+Joint : cordon 1.00, rainure 1.30 x 1.50, écrasement 22.5 %, hauteur écrasée 0.775, largeur 1.180, remplissage 78 %
+Joint : périmètre axe 303.5 mm, flanc intérieur rainure 299.4 mm (DI équivalent 95.3 mm)
+Coupons : coupon_bas_coque_avant, coupon_garmin_jeu18, coupon_garmin_jeu20, coupon_garmin_jeu22
+ carte insérée en couleurs (85 pièces)
+Terminé.

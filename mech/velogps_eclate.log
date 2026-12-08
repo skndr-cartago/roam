@@ -1,0 +1,9 @@
+Éclaté : construction des pièces
+Construction (DETAIL=1)
+ coque avant ok
+ coque arrière ok
+ carte réelle : /home/skndr/WS/TunisianEmbedded/projects/gps/boards/velogps/velogps.step (190 solides)
+ joint ok
+ clavier ok
+ membrane ok
+Éclaté exporté : /home/skndr/WS/TunisianEmbedded/projects/gps/mech/velogps_eclate.step (136 objets)
